@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">A secondhand clothes trader at her market stall</title>
+  <desc id="d">Illustration of a smiling woman in a coral head wrap standing behind a stall counter, checking her phone. Dresses and shirts hang behind her under a green and cream awning. A wrapped bale of clothes sits in front.</desc>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="26" height="26" fill="#0A5C33"/><circle cx="7" cy="7" r="4.2" fill="#FFC72C"/><circle cx="20" cy="20" r="4.2" fill="#FF5B45"/></pattern>
+    <pattern id="stripes" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#FFF3E6"/><rect width="9" height="22" fill="#1A1411"/></pattern>
+    <pattern id="kente" width="48" height="48" patternUnits="userSpaceOnUse"><rect width="48" height="48" fill="#FFC72C"/><rect width="24" height="24" fill="#FF5B45"/><rect x="24" y="24" width="24" height="24" fill="#0A5C33"/><rect x="9" y="9" width="6" height="6" fill="#FFF3E6"/><rect x="33" y="33" width="6" height="6" fill="#FFF3E6"/></pattern>
+    <pattern id="pinkdots" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#FF8FA8"/><circle cx="11" cy="11" r="4" fill="#FFF3E6"/></pattern>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0AE00"/><stop offset="1" stop-color="#E29C00"/></linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.07  0 0 0 0 0.04  0 0 0 0.16 0"/></filter>
+    <clipPath id="frame"><rect width="800" height="1000"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="1000" fill="#FFC72C"/>
+    <circle cx="640" cy="170" r="130" fill="#FFD866"/>
+    <circle cx="640" cy="170" r="84" fill="#FFE08E"/>
+
+    <!-- stall frame -->
+    <rect x="46" y="150" width="16" height="800" fill="#1A1411"/>
+    <rect x="738" y="150" width="16" height="800" fill="#1A1411"/>
+    <rect x="62" y="246" width="676" height="12" rx="6" fill="#1A1411"/>
+
+    <!-- hanging clothes: left -->
+    <g stroke="#1A1411" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M128 258v-4m0 0-26 16h52z"/><path d="M226 258v-4m0 0-26 16h52z"/><path d="M318 258v-4m0 0-26 16h52z"/></g>
+    <path d="M110 272h36l8 70 44 230H58l44-230z" fill="#FF5B45"/>
+    <path d="M110 272h36l4 40h-44z" fill="#E4432E"/>
+    <path d="M206 272h40l52 40-16 44-26-12v150H196V344l-26 12-16-44z" fill="#2F5BD8"/>
+    <path d="M200 478h52v12h-52z" fill="#FFF3E6" opacity=".9"/>
+    <path d="M296 272h44v40l8 215h-40l-6-170-6 170h-40l8-215z" fill="url(#stripes)"/>
+
+    <!-- hanging clothes: right -->
+    <g stroke="#1A1411" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M488 258v-4m0 0-26 16h52z"/><path d="M586 258v-4m0 0-26 16h52z"/><path d="M676 258v-4m0 0-26 16h52z"/></g>
+    <path d="M470 272h36l10 56 40 252H420l40-252z" fill="url(#pinkdots)"/>
+    <path d="M566 272h40l52 40-16 44-26-12v168H556V344l-26 12-16-44z" fill="#FFF3E6"/>
+    <path d="M556 400h72v14h-72zM556 440h72v14h-72z" fill="#0A5C33"/>
+    <path d="M656 272h40l8 46 28 262H620l28-262z" fill="url(#kente)"/>
+
+    <!-- awning -->
+    <g>
+      <path d="M26 56H774L744 160H56z" fill="#0A5C33"/>
+      <g fill="#FFF3E6">
+        <path d="M56 56h86l-8 104H56z M228 56h86l-4 104h-86z M400 56h86l-0 104h-86z M572 56h86l8 104h-86z"/>
+      </g>
+      <g fill="#0A5C33">
+        <path d="M142 56h86l-4 104h-90z"/>
+      </g>
+      <!-- scallops -->
+      <g>
+        <path d="M54 160a43 43 0 0 0 86 0z" fill="#0A5C33"/>
+        <path d="M140 160a43 43 0 0 0 86 0z" fill="#FFF3E6"/>
+        <path d="M226 160a43 43 0 0 0 86 0z" fill="#0A5C33"/>
+        <path d="M312 160a43 43 0 0 0 86 0z" fill="#FFF3E6"/>
+        <path d="M398 160a43 43 0 0 0 86 0z" fill="#0A5C33"/>
+        <path d="M484 160a43 43 0 0 0 86 0z" fill="#FFF3E6"/>
+        <path d="M570 160a43 43 0 0 0 86 0z" fill="#0A5C33"/>
+        <path d="M656 160a43 43 0 0 0 90 0z" fill="#FFF3E6"/>
+      </g>
+      <rect x="26" y="46" width="748" height="22" rx="11" fill="#1A1411"/>
+    </g>
+
+    <!-- trader: head wrap behind head -->
+    <g>
+      <ellipse cx="402" cy="262" rx="92" ry="58" fill="#FF5B45"/>
+      <path d="M318 270c20-40 70-62 118-48 36 10 52 38 48 70-28-30-110-46-166-22z" fill="#FF8A78"/>
+      <path d="M330 292c30-28 100-34 150 0" fill="none" stroke="#E4432E" stroke-width="10" stroke-linecap="round"/>
+      <path d="M350 246c28-22 74-26 108-4" fill="none" stroke="#FFC72C" stroke-width="9" stroke-linecap="round"/>
+      <path d="M458 214c34-30 74-18 72 12-2 26-34 30-58 14 24-6 30-22 6-26-16-2-24 6-20 0z" fill="#FF5B45"/>
+      <circle cx="486" cy="232" r="14" fill="#E4432E"/>
+    </g>
+    <!-- neck + head -->
+    <rect x="376" y="384" width="52" height="70" rx="20" fill="#6E3B26"/>
+    <ellipse cx="402" cy="336" rx="64" ry="72" fill="#6E3B26"/>
+    <ellipse cx="340" cy="342" rx="11" ry="16" fill="#6E3B26"/><ellipse cx="464" cy="342" rx="11" ry="16" fill="#6E3B26"/>
+    <circle cx="338" cy="366" r="8" fill="#FFC72C"/><circle cx="466" cy="366" r="8" fill="#FFC72C"/>
+    <!-- face -->
+    <path d="M358 318q15-12 32-2M414 316q17-10 32 2" fill="none" stroke="#2A150D" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="374" cy="336" rx="6" ry="7" fill="#1A1411"/><ellipse cx="430" cy="336" rx="6" ry="7" fill="#1A1411"/>
+    <circle cx="376" cy="333" r="2" fill="#FFF3E6"/><circle cx="432" cy="333" r="2" fill="#FFF3E6"/>
+    <path d="M402 344q-8 20 4 26" fill="none" stroke="#4A2415" stroke-width="5" stroke-linecap="round"/>
+    <path d="M382 382q20 14 42 0" fill="none" stroke="#2A150D" stroke-width="5.5" stroke-linecap="round"/><path d="M390 388q12 7 26 0" fill="none" stroke="#9A4A38" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <circle cx="360" cy="372" r="12" fill="#FF5B45" opacity=".28"/><circle cx="446" cy="372" r="12" fill="#FF5B45" opacity=".28"/>
+
+    <!-- body: wax-print top -->
+    <path d="M318 500c6-40 42-58 84-58s78 18 84 58l16 170H302z" fill="url(#dots)"/>
+    <path d="M364 446q38 56 76 0l12 8q-50 76-100 0z" fill="#6E3B26"/>
+    <!-- arms and phone -->
+    <path d="M326 492 308 580 372 566" fill="none" stroke="#6E3B26" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M478 492 496 580 432 566" fill="none" stroke="#6E3B26" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M322 482 314 520M482 482 490 520" stroke="url(#dots)" stroke-width="46" stroke-linecap="round"/>
+    <rect x="368" y="504" width="68" height="112" rx="14" fill="#1A1411"/>
+    <rect x="374" y="512" width="56" height="96" rx="9" fill="#FFF3E6"/>
+    <rect x="380" y="522" width="30" height="5" rx="2.5" fill="#1A1411"/>
+    <rect x="380" y="536" width="44" height="22" rx="6" fill="#FBE0BC"/>
+    <rect x="385" y="545" width="34" height="6" rx="3" fill="#E5D3B8"/><rect x="385" y="545" width="21" height="6" rx="3" fill="#8A4A06"/>
+    <rect x="380" y="566" width="44" height="32" rx="7" fill="#0A5C33"/>
+    <circle cx="372" cy="574" r="17" fill="#6E3B26"/><circle cx="432" cy="574" r="17" fill="#6E3B26"/>
+
+    <!-- counter -->
+    <rect x="14" y="640" width="772" height="30" rx="8" fill="#D9743C"/>
+    <rect x="30" y="670" width="740" height="150" fill="#B0541F"/>
+    <g stroke="#8E3F14" stroke-width="4"><path d="M122 670v150M214 670v150M306 670v150M398 670v150M490 670v150M582 670v150M674 670v150"/></g>
+    <!-- folded stacks on counter -->
+    <g>
+      <rect x="62" y="548" width="132" height="26" rx="6" fill="#2F5BD8"/><rect x="66" y="574" width="124" height="26" rx="6" fill="#FFF3E6"/><rect x="60" y="600" width="136" height="26" rx="6" fill="#FF5B45"/><rect x="64" y="626" width="128" height="16" rx="5" fill="#0A5C33"/>
+      <rect x="590" y="580" width="120" height="30" rx="6" fill="#FF8FA8"/><rect x="594" y="610" width="112" height="30" rx="6" fill="url(#stripes)"/>
+    </g>
+
+    <!-- ground and bale -->
+    <rect x="0" y="820" width="800" height="180" fill="url(#ground)"/>
+    <ellipse cx="640" cy="936" rx="130" ry="16" fill="#1A1411" opacity=".18"/>
+    <g>
+      <rect x="548" y="742" width="184" height="190" rx="26" fill="#2F5BD8"/>
+      <path d="M572 750h28L560 928h-8a26 26 0 0 1-4-14v-146a26 26 0 0 1 24-18z" fill="#4C79EC" opacity=".8"/>
+      <rect x="548" y="796" width="184" height="16" fill="#1A1411"/><rect x="548" y="866" width="184" height="16" fill="#1A1411"/>
+      <rect x="640" y="742" width="16" height="190" fill="#1A1411" opacity=".85"/>
+      <path d="M690 880l34 8-6 46-34-6z" fill="#FFF3E6"/><path d="M698 896h18M696 908h18" stroke="#1A1411" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <rect width="800" height="1000" filter="url(#grain)" opacity=".55"/>
+  </g>
+</svg>

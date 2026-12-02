@@ -1,0 +1,10 @@
+dist-preview
+staged
+node_modules
+.wrangler
+.DS_Store
+dist
+screenshots
+sikawise-dist.zip
+*.log
+.env*

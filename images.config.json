@@ -1,0 +1,63 @@
+{
+  "alt": "Four women clothing traders stand side by side behind piles of colourful clothes at a market in Accra, Ghana, smiling at the camera.",
+  "isGenerated": false,
+  "caption": "Clothing traders at Kwame Nkrumah Circle Market, Accra, Ghana.",
+  "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+  "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8096_fully_released/",
+  "licenseName": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "cropNote": "Full frame, resized for the web.",
+  "notEndorsement": "The people pictured are not connected to SikaWise.",
+  "captionWhenPlaceholder": "Placeholder image, not for release",
+  "captionWhenGenerated": "Illustrative image",
+  "licenseConfirmed": true,
+  "licenseNote": "CC BY-NC 4.0 allows non-commercial use only. Confirmed by the project owner on 2026-11-28: SikaWise is a non-commercial, non-profit use. If that ever changes, set licenseConfirmed to false and ask Images of Empowerment for permission. Credit is given on the Image credits page, which the Images of Empowerment licensing page allows (\"together with other similar credits and attributions\" in a single place).",
+  "crops": {
+    "mobile": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        480,
+        720,
+        960
+      ],
+      "focal": [
+        0.5,
+        0.55
+      ]
+    },
+    "tablet": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        900,
+        1400
+      ],
+      "focal": [
+        0.5,
+        0.55
+      ]
+    },
+    "desktop": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        900,
+        1300,
+        1800
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "showCredit": false,
+  "showCreditNote": "false = hide the credit, licence links, crop note and not-endorsement line (design preview only). CC BY-NC requires attribution wherever the photo is public, so npm run ship refuses to deploy while this is false."
+}

@@ -1,0 +1,49 @@
+{
+  "version": "cc0db44321",
+  "placeholder": false,
+  "generated": false,
+  "showCredit": false,
+  "licenseConfirmed": true,
+  "alt": "Four women clothing traders stand side by side behind piles of colourful clothes at a market in Accra, Ghana, smiling at the camera.",
+  "crops": {
+    "mobile": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        480,
+        720,
+        960
+      ]
+    },
+    "tablet": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        900,
+        1400
+      ]
+    },
+    "desktop": {
+      "ratio": [
+        3,
+        2
+      ],
+      "widths": [
+        900,
+        1300,
+        1800
+      ]
+    }
+  },
+  "caption": "Clothing traders at Kwame Nkrumah Circle Market, Accra, Ghana.",
+  "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+  "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8096_fully_released/",
+  "licenseName": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "cropNote": "Full frame, resized for the web.",
+  "notEndorsement": "The people pictured are not connected to SikaWise."
+}

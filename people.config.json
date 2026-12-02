@@ -1,0 +1,90 @@
+{
+  "note": "Photographs for the carousel and the offline section. 'cleared' photos may ship. 'staged' photos build only into a preview (STAGE_PREVIEW=1) and never into dist.",
+  "notEndorsement": "The people pictured are not SikaWise users and are not connected to SikaWise.",
+  "photos": [
+    {
+      "slug": "vida",
+      "status": "cleared",
+      "source": "source-images/new/vida.jpg",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "Vida Ofori stands with her hands on her hips behind baskets of tomatoes and peppers at her stall in Makola Market, Accra.",
+      "caption": "Vida Ofori at her tomato stand, Makola Market, Accra, Ghana.",
+      "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+      "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8033_fully_released/",
+      "licenseName": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "cropNote": "Full frame, resized for the web."
+    },
+    {
+      "slug": "veronica",
+      "status": "cleared",
+      "source": "source-images/new/veronica.jpg",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "Veronica Boakye stands in a red apron at her stall of cosmetics, hair and skin products at Kwame Nkrumah Circle Market, Accra.",
+      "caption": "Veronica Boakye at her cosmetics stall, Kwame Nkrumah Circle Market, Accra, Ghana.",
+      "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+      "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8094_fully_released/",
+      "licenseName": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "cropNote": "Full frame, resized for the web."
+    },
+    {
+      "slug": "kenya",
+      "status": "cleared",
+      "source": "source-images/new/kenya-market.jpg",
+      "widths": [
+        900,
+        1400,
+        2000
+      ],
+      "alt": "A woman at a market in Kenya scoops dried beans from a sack, with more sacks of grain and pulses and a wall of shoes behind her.",
+      "caption": "A market scene in Kenya.",
+      "credit": "Photo: safaritravelplus, via Wikimedia Commons. Public domain (CC0), no credit required.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_Selling_At_Market.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "cropNote": "Full frame, resized for the web."
+    },
+    {
+      "slug": "sophia",
+      "status": "staged",
+      "source": "staged/sophia-preview-1600.jpg",
+      "widths": [
+        800,
+        1400
+      ],
+      "alt": "Sophia smiles beside the shelves of her provision shop, with cooking oil, tinned food, eggs and vegetables behind her.",
+      "caption": "Sophia in her provision shop. Place and date to be confirmed.",
+      "credit": "Photo from BRAC USA. Preview only: permission to use it on the homepage is pending, and the photographer credit (file metadata: cypherphotos.com) is unconfirmed.",
+      "sourceUrl": "https://www.bracusa.org/news/brac-launches-microfinance-institution-in-ghana-to-empower-women/",
+      "licenseName": "All rights reserved, permission pending",
+      "licenseUrl": "",
+      "cropNote": "Preview file is the 1600 px web version; a larger original is needed before release."
+    },
+    {
+      "slug": "provision",
+      "status": "cleared",
+      "source": "source-images/new/provision-store.jpg",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "A shopkeeper in a red top serves a customer at her provision store in Ghana, with shelves of tinned food, sachets and sweets behind her.",
+      "caption": "A provision store in Ghana.",
+      "credit": "Photo: SAgbley, via Wikimedia Commons (Wiki Loves Africa 2017). Licensed under CC BY-SA 4.0.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Provision_Store.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropNote": "Resized for the web."
+    }
+  ]
+}

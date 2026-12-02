@@ -1,0 +1,81 @@
+{
+  "notEndorsement": "The people pictured are not SikaWise users and are not connected to SikaWise.",
+  "photos": {
+    "vida": {
+      "slug": "vida",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "Vida Ofori stands with her hands on her hips behind baskets of tomatoes and peppers at her stall in Makola Market, Accra.",
+      "caption": "Vida Ofori at her tomato stand, Makola Market, Accra, Ghana.",
+      "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+      "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8033_fully_released/",
+      "licenseName": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "cropNote": "Full frame, resized for the web.",
+      "hash": "4fca6bf0",
+      "width": 2560,
+      "height": 1707,
+      "ratio": 1.5
+    },
+    "veronica": {
+      "slug": "veronica",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "Veronica Boakye stands in a red apron at her stall of cosmetics, hair and skin products at Kwame Nkrumah Circle Market, Accra.",
+      "caption": "Veronica Boakye at her cosmetics stall, Kwame Nkrumah Circle Market, Accra, Ghana.",
+      "credit": "Courtesy of Jonathan Torgovnik/Getty Images/Images of Empowerment. Some rights reserved.",
+      "sourceUrl": "https://www.imagesofempowerment.org/wiego_accra_8094_fully_released/",
+      "licenseName": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "cropNote": "Full frame, resized for the web.",
+      "hash": "1a558a8b",
+      "width": 2560,
+      "height": 1707,
+      "ratio": 1.5
+    },
+    "kenya": {
+      "slug": "kenya",
+      "widths": [
+        900,
+        1400,
+        2000
+      ],
+      "alt": "A woman at a market in Kenya scoops dried beans from a sack, with more sacks of grain and pulses and a wall of shoes behind her.",
+      "caption": "A market scene in Kenya.",
+      "credit": "Photo: safaritravelplus, via Wikimedia Commons. Public domain (CC0), no credit required.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_Selling_At_Market.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "cropNote": "Full frame, resized for the web.",
+      "hash": "7373a53c",
+      "width": 3984,
+      "height": 2656,
+      "ratio": 1.5
+    },
+    "provision": {
+      "slug": "provision",
+      "widths": [
+        800,
+        1400,
+        2000
+      ],
+      "alt": "A shopkeeper in a red top serves a customer at her provision store in Ghana, with shelves of tinned food, sachets and sweets behind her.",
+      "caption": "A provision store in Ghana.",
+      "credit": "Photo: SAgbley, via Wikimedia Commons (Wiki Loves Africa 2017). Licensed under CC BY-SA 4.0.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Provision_Store.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropNote": "Resized for the web.",
+      "hash": "bbebb2e1",
+      "width": 3840,
+      "height": 2560,
+      "ratio": 1.5
+    }
+  }
+}
